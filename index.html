@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<link rel="stylesheet" href="style.css">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oscorp Industries — Innovation Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <div class="navbar__logo">
+        <div class="navbar__logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#0D1117" />
+            <path d="M2 17L12 22L22 17" stroke="#0D1117" stroke-width="2" stroke-linejoin="round" />
+            <path d="M2 12L12 17L22 12" stroke="#0D1117" stroke-width="2" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <span class="navbar__logo-text">OSC<span>CORP</span></span>
+      </div>
+
+      <nav class="navbar__nav">
+        <a href="#research">Pesquisa</a>
+        <a href="#process">Processo</a>
+        <a href="#careers">Carreiras</a>
+        <a href="#contact">Contato</a>
+      </nav>
+
+      <div class="navbar__status">
+        <span class="status-dot"></span>
+        <span>SISTEMAS ONLINE</span>
+      </div>
+
+      <button class="navbar__hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO / BANNER RESPONSIVO ===== -->
+  <!--
+    TÉCNICA: tag <picture> — carrega SOMENTE a imagem do dispositivo atual.
+    Media queries no style.css controlam o display-tag de diagnóstico no canto.
+  -->
+  <section class="hero">
+
+    <!-- Indicador didático: qual imagem está ativa -->
+    <div class="hero__device-tag device-desktop">🖥️ DESKTOP VIEW</div>
+    <div class="hero__device-tag device-tablet">📱 TABLET VIEW</div>
+    <div class="hero__device-tag device-mobile">📲 MOBILE VIEW</div>
+
+    <!-- TAG <picture> — Técnica profissional responsiva -->
+    <picture>
+      <!-- Celular: ≤ 768px → imagem de placas eletrônicas -->
+      <source media="(max-width: 768px)"
+        srcset="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwXEg6JqrptdYauTplusuuL9JejfC7KfJ5Sg&s">
+
+      <!-- Tablet: ≤ 1024px → equipe da empresa -->
+      <source media="(max-width: 1024px)"
+        srcset="https://cdn.dribbble.com/userupload/9926334/file/original-b4979b623ad6ffe7f3f702c28152af84.jpg">
+
+      <!-- Desktop: padrão → indústria/fábrica futurista -->
+      <img src="https://images.nightcafe.studio/jobs/zmOIo5K2YxPLOLGdiEHm/zmOIo5K2YxPLOLGdiEHm--1--6mgzx.jpg"
+        alt="Oscorp Industries — Instalações de Pesquisa Avançada" loading="eager">
+    </picture>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <div class="hero__eyebrow-line"></div>
+        <span class="hero__eyebrow-text">Semana da Indústria 2025</span>
+      </div>
+
+      <h1 class="hero__title">
+        Innovation<br>
+        <span>Beyond</span><br>
+        Limits
+      </h1>
+
+      <p class="hero__subtitle">
+        Redefinindo os limites da ciência e da engenharia avançada.
+        Pesquisas em biotecnologia, robótica e IA que moldam o amanhã.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#research" class="btn btn-primary">
+          Explorar Pesquisas
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#careers" class="btn btn-secondary">
+          Trabalhe Conosco
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-bar__grid">
+        <div class="stat-item">
+          <span class="stat-item__value">47+</span>
+          <span class="stat-item__label">Anos de Inovação</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__value">2.3k</span>
+          <span class="stat-item__label">Cientistas e Engenheiros</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__value">890</span>
+          <span class="stat-item__label">Patentes Registradas</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__value">38</span>
+          <span class="stat-item__label">Países com Presença</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ÁREAS DE PESQUISA (GRID) ===== -->
+  <section class="research" id="research">
+    <div class="container">
+      <div class="section-header">
+        <span class="label-tag">Áreas de Atuação</span>
+        <h2>Fronteiras da <span>Ciência</span></h2>
+        <p>Nossas divisões de pesquisa trabalham na interseção entre disciplinas para criar soluções que não existiam
+          antes.</p>
+      </div>
+
+      <div class="research__grid">
+
+        <!-- Card Destaque (span 2) -->
+        <div class="card card--featured">
+          <div class="card__content">
+            <div class="card__icon">🧬</div>
+            <h3 class="card__title">Engenharia Genética & Biotecnologia</h3>
+            <p class="card__desc">Nosso laboratório de engenharia genética lidera pesquisas em modificação de sequências
+              de DNA para desenvolvimento de tratamentos de nova geração, com foco em precisão molecular.</p>
+            <span class="card__tag card__tag--green">Projeto Ativo</span>
+          </div>
+          <div class="card__visual">🔬</div>
+        </div>
+
+        <!-- Card Normal -->
+        <div class="card">
+          <div class="card__icon">🤖</div>
+          <h3 class="card__title">Robótica Avançada</h3>
+          <p class="card__desc">Desenvolvimento de sistemas autônomos com capacidade de aprendizado adaptativo para
+            ambientes industriais de alto risco.</p>
+          <span class="card__tag card__tag--blue">Em Desenvolvimento</span>
+        </div>
+
+        <!-- Card Normal -->
+        <div class="card">
+          <div class="card__icon">🧠</div>
+          <h3 class="card__title">Inteligência Artificial</h3>
+          <p class="card__desc">Modelos de IA proprietários aplicados a análise genômica, descoberta de moléculas e
+            otimização de processos industriais complexos.</p>
+          <span class="card__tag card__tag--green">Ativo</span>
+        </div>
+
+        <!-- Card Normal -->
+        <div class="card">
+          <div class="card__icon">⚗️</div>
+          <h3 class="card__title">Novos Materiais</h3>
+          <p class="card__desc">Pesquisa em nanomateriais, polímeros de alto desempenho e ligas metálicas para
+            aplicações aeroespaciais e médicas.</p>
+          <span class="card__tag card__tag--blue">Pesquisa</span>
+        </div>
+
+        <!-- Card Normal -->
+        <div class="card">
+          <div class="card__icon">⚡</div>
+          <h3 class="card__title">Energia Limpa</h3>
+          <p class="card__desc">Sistemas de armazenamento de energia de nova geração e células de combustível de alta
+            eficiência para o setor industrial.</p>
+          <span class="card__tag card__tag--green">Prioridade</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESSO (FLEXBOX) ===== -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="label-tag">Metodologia</span>
+        <h2>Como <span>Operamos</span></h2>
+        <p>Um processo rigoroso que garante que cada inovação seja segura, escalável e impactante.</p>
+      </div>
+
+      <div class="process__steps">
+        <div class="process__step">
+          <div class="process__step-num">01</div>
+          <h4 class="process__step-title">Identificação</h4>
+          <p class="process__step-desc">Mapeamos problemas científicos de alto impacto em parceria com institutos
+            globais de pesquisa.</p>
+        </div>
+        <div class="process__step">
+          <div class="process__step-num">02</div>
+          <h4 class="process__step-title">Hipótese</h4>
+          <p class="process__step-desc">Formulamos hipóteses baseadas em dados com nossos modelos de IA preditiva e
+            revisão de literatura.</p>
+        </div>
+        <div class="process__step">
+          <div class="process__step-num">03</div>
+          <h4 class="process__step-title">Experimentação</h4>
+          <p class="process__step-desc">Realizamos testes em nossos laboratórios de biossegurança nível 4 com protocolos
+            de máxima precisão.</p>
+        </div>
+        <div class="process__step">
+          <div class="process__step-num">04</div>
+          <h4 class="process__step-title">Validação</h4>
+          <p class="process__step-desc">Peer review interno e externo antes de qualquer aplicação prática ou publicação
+            científica.</p>
+        </div>
+        <div class="process__step">
+          <div class="process__step-num">05</div>
+          <h4 class="process__step-title">Escala</h4>
+          <p class="process__step-desc">Transferência tecnológica para produção industrial com monitoramento contínuo de
+            qualidade e segurança.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section" id="careers">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-box__text">
+          <h2 class="cta-box__title">Faça Parte do <span>Futuro</span></h2>
+          <p class="cta-box__desc">
+            A Oscorp Industries está recrutando cientistas, engenheiros e pesquisadores excepcionais para expandir as
+            fronteiras do possível.
+          </p>
+        </div>
+        <div class="cta-box__actions">
+          <a href="#" class="btn btn-primary">Ver Vagas Abertas</a>
+          <a href="#" class="btn btn-secondary">Nosso Lab Tour</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <div class="footer__brand-dot"></div>
+            <span class="footer__brand-name">OSC<span>CORP</span> INDUSTRIES</span>
+          </div>
+          <p>Pioneiros em pesquisa avançada, biotecnologia e engenharia de sistemas complexos. Transformando o
+            impossível em realidade desde 1978.</p>
+        </div>
+
+        <div class="footer__col">
+          <h5 class="footer__col-title">Empresa</h5>
+          <ul>
+            <li><a href="#">Sobre a Oscorp</a></li>
+            <li><a href="#">Liderança</a></li>
+            <li><a href="#">Sustentabilidade</a></li>
+            <li><a href="#">Imprensa</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h5 class="footer__col-title">Pesquisa</h5>
+          <ul>
+            <li><a href="#">Biotecnologia</a></li>
+            <li><a href="#">Robótica</a></li>
+            <li><a href="#">Publicações</a></li>
+            <li><a href="#">Laboratórios</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h5 class="footer__col-title">Contato</h5>
+          <ul>
+            <li><a href="#">Parcerias</a></li>
+            <li><a href="#">Carreiras</a></li>
+            <li><a href="#">Investidores</a></li>
+            <li><a href="#">Suporte</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2025 OSCORP INDUSTRIES. TODOS OS DIREITOS RESERVADOS.</p>
+        <span class="footer__bottom-id">SYS-ID: OCI-2025-WEB-∆</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
